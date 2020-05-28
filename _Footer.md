@@ -1,0 +1,1 @@
+이곳은 Gugu의 QA Work-Flow 연습용 채널입니다.
